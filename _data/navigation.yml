@@ -14,14 +14,14 @@ main:
   - title: "about me"
     url: /about/
 
+  - title: "research"
+    url: /research/ 
+
   - title: "teaching"
     url: /teaching/  
 
   - title: "outreach"
-    url: /outreach/  
-
-  - title: "research"
-    url: /research/  
+    url: /outreach/   
   
   - title: "publications"
     url: /publications/

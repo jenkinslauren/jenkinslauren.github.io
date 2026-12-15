@@ -15,7 +15,7 @@
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
     "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
 
-    "include/mixins",
+    "include/mixins", 
     "vendor/susy/susy",
 
     "layout/reset",
