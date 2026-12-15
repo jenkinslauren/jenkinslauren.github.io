@@ -878,16 +878,18 @@
 
 .banner-photo {
   width: 100%;
-  height: 200px; 
+  height: 200px;
   overflow: hidden;
   position: relative;
+  margin-bottom: 0;
 }
 
 .banner-photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover; 
-  object-position: center 60%; 
+  object-fit: cover;
+  object-position: center 60%;
+  display: block;
 }
 
 .research-section {
