@@ -7,11 +7,14 @@
   line-height: 1.15;
   text-align: left;
   max-width: 1050px;
-  margin: 0 auto 0.2em;
+  margin: 0 auto 0.5em;
 }
 
 .research-section h2 {
-    font-family: 'Newsreader', serif;
-    font-weight: 500;
-    margin: 0 auto 0em;
+  font-family: 'Newsreader', serif;
+  font-weight: 500;
+}
+
+.research-section p {
+  font-weight: 400;
 }
