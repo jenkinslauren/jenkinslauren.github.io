@@ -887,7 +887,6 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 0.55rem;
-  margin-bottom: 1rem;
 }
 
 .research-nav-group:last-child {
@@ -928,6 +927,14 @@
 .research-nav-group a:hover {
   background: rgba(120, 160, 120, 0.25);
   border-color: rgba(120, 160, 120, 0.5);
+}
+
+.research-nav-links {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 @media (max-width: 768px) {
