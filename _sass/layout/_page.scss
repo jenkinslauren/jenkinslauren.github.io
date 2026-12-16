@@ -818,54 +818,240 @@
   }
 }
 
+.research-section {
+  width: 100%;
+  margin-bottom: 3rem;
+}
+
+.research-section h1,
+.research-section h2 {
+  font-family: $header-font-family;
+  margin-top: 0;
+}
+
+.research-section h1 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  max-width: 1050px;
+  margin: 0 auto 1rem;
+}
+
+.research-section h2 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+}
+
+.research-section p {
+  font-weight: 400;
+  line-height: 1.4;
+  margin-top: 0.2rem;
+}
+
+
+/* Introduction layout */
+
+.research-intro {
+  margin-bottom: 3rem;
+}
+
+.research-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.research-intro-text {
+  text-align: center;
+}
+
+.research-intro-text p {
+  max-width: 500px;
+  margin: 0 auto 1rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.research-intro-image img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.research-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.research-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.research-nav-group h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.2rem;
+}
+
+.research-nav-group a {
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: var(--global-link-color);
+  transition: color 0.15s ease;
+}
+
+.research-nav-group a:hover {
+  text-decoration: underline;
+  color: var(--global-link-color-hover);
+}
+
+.mastif-carousel-section {
+  scroll-margin-top: 120px;
+}
+
+.mastif-carousel-section .mastif-content-wrapper {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.mastif-carousel-section .photo-carousel {
+  flex: 0 0 40%;
+  position: relative;
+  min-width: 250px;
+}
+
+.mastif-carousel-section .mastif-text {
+  flex: 1 1 55%;
+  min-width: 250px;
+}
+
+.mastif-carousel-section .photo-carousel-track img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
 .mastif-logo {
   display: block;
   max-width: 200px;
   height: auto;
-  margin: 1rem 0 0.5rem 0;
+  margin: 0 0 1rem;
+}
+
+#dissertation {
+  scroll-margin-top: 120px;
 }
 
 .chapter-columns {
   display: flex;
   gap: 2rem;
-  margin-top: 2rem;
-  flex-wrap: wrap; 
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
 }
 
 .chapter-column {
   flex: 1;
-  min-width: 250px; 
+  min-width: 250px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
+  scroll-margin-top: 120px;
 }
 
 .chapter-column img {
   width: 100%;
-  max-width: 300px;
-  height: auto;
-  border-radius: 6px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-  margin-bottom: 0.5rem;
+  max-width: none;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+  box-shadow: none;
 }
 
 .chapter-column h3 {
-  margin-top: 0.15rem;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
+  margin: 0.25rem 0 0.5rem;
 }
 
 .chapter-column p {
   margin-top: 0.5rem;
 }
 
-.references {
-  margin-top: 3rem;
-  font-size: 0.9rem;
-  line-height: 1.4;
+.research-video {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  margin-top: 1rem;
 }
 
-@media (max-width: 900px) {
+.research-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 6px;
+}
+
+#mastif,
+#pollen,
+#topography,
+#biogeography,
+#blandings {
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 768px) {
+
+  .research-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .research-intro-image {
+    order: -1;
+  }
+
+  .research-intro-image img {
+    height: 240px;
+  }
+
+  .research-navigation {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .research-nav-group {
+    min-width: 130px;
+  }
+
+  .mastif-carousel-section .mastif-content-wrapper {
+    flex-direction: column;
+  }
+
+  .mastif-carousel-section .photo-carousel,
+  .mastif-carousel-section .mastif-text {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
   .chapter-columns {
     flex-direction: column;
     gap: 2rem;
@@ -890,21 +1076,6 @@
   object-fit: cover;
   object-position: center 60%;
   display: block;
-}
-
-.research-section {
-  margin-bottom: 0rem;
-  overflow: hidden;
-  width: 100%;
-}
-
-.research-section h1,
-.research-section h2 {
-  margin-top: 0rem;
-}
-
-.research-section p {
-  margin-top: 0.2rem;
 }
 
 .publications {
