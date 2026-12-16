@@ -838,7 +838,7 @@
 
 .research-intro-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1.1fr;
+  grid-template-columns: 1.3fr 1.1fr;
   gap: 2rem;
   align-items: center;
 }
@@ -880,18 +880,6 @@
   letter-spacing: 0.04em;
   color: #3d5442;
   margin-bottom: 0.6rem;
-}
-
-.research-nav-group {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
-  margin-bottom: 0.65rem;
-}
-
-.research-nav-group:last-child {
-  margin-bottom: 0;
 }
 
 .research-nav-group {
